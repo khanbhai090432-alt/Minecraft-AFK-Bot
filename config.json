@@ -1,6 +1,6 @@
 {
-  "serverHost": "example.aternos.me",
-  "serverPort": 12345,
+  "serverHost": "playredmc.aternos.me",
+  "serverPort": 50258,
   "botUsername": "MyBot",
   "botChunk": 1
 }
