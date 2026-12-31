@@ -228,7 +228,7 @@ function createBot() {
     port: config.serverPort,
     username: config.botUsername,
     auth: 'offline',
-    version: 1.20.4,
+    version: '1.20.4',
     viewDistance: config.botChunk
   });
   bot = currentBot;
