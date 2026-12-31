@@ -311,8 +311,9 @@ function createBot() {
     reconnectAttempts += 1;
     reconnectTimer = setTimeout(() => {
       reconnectTimer = undefined;
-      if (!sleeping) createBot();
+      // if (!sleeping) createBot();
     }, delay);
+
   });
 }
 
